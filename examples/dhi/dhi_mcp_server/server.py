@@ -1,5 +1,7 @@
 from mcp.server.fastmcp import FastMCP
 
+import utils.transport
+import utils.session
 # Initialize a new MCP server with a name
 mcp = FastMCP("DhiMCPServer")
 
