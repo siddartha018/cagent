@@ -6,12 +6,12 @@ evals
 *.db
 /cagent
 .crush
-.vscode
 
 # agents
 agent.yaml
 vendor
 
 # Local environment files
-.env.local
 .claude/settings.local.json
+config.bat
+node_modules
